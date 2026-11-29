@@ -82,6 +82,10 @@ nav {
     width: calc(100vw * 0.618);
 }
 
+.recipe-card {
+    width: 61.8%;
+}
+
 .card-body {
     display: flex;
     align-items: center;
@@ -89,6 +93,30 @@ nav {
     text-align: center;
 
     flex-direction: column;
+}
+
+@media (max-width: 768px) {
+    .child-card {
+        width: calc(100vw - 24px);
+    }
+
+    .child-card .recipe-card {
+        width: 100% !important;
+    }
+
+    .table {
+        width: 100% !important;
+    }
+}
+
+.homepage-card {
+    width: 32rem;
+}
+
+@media (max-width: 768px) {
+    .homepage-card {
+        width: calc(100vw - 24px);
+    }
 }
 
 .separator {
