@@ -326,3 +326,34 @@ nav {
 
     opacity: 0.667;
 }
+
+.navbar-collapse {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.navbar-nav {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    width: max-content;
+    margin: 0 auto;
+}
+
+.card {
+    opacity: 0;
+
+    transform: translateY(calc(100vh * 0.01618)) scale(0.99618);
+
+    transition:
+        opacity 618ms ease,
+        transform 618ms cubic-bezier(0.382, 1, 0.618, 1);
+}
+
+.card.ready {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.nav-link {
+    white-space: nowrap;
+}
