@@ -111,7 +111,7 @@ nav {
 
 .homepage-card {
     width: calc(100vw * 0.382);
-    margin-bottom: 0;
+    margin-bottom: calc(100vh * 0.382 * 0.618);
 }
 
 @media (max-width: 768px) {
