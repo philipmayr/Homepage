@@ -118,7 +118,7 @@ nav {
         width: calc(100vw - 24px);
     }
 
-    container-fluid {
+    .container-fluid {
         width: calc((100vw - 24px) * 0.618) !important;
     }
 }
