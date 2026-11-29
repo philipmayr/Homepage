@@ -69,7 +69,7 @@ nav {
 
 .card {
     margin: auto auto 0 auto;
-    margin-bottom: calc(100vh * 0.618);
+    margin-bottom: calc(100vh * 0.382 * 0.618);
     aspect-ratio: 1.618 / 1;
     background: rgba(255, 255, 255, 0.318);
     backdrop-filter: blur(12px);
@@ -110,7 +110,8 @@ nav {
 }
 
 .homepage-card {
-    width: 32rem;
+    width: calc(100vw * 0.382);
+    margin-bottom: 0;
 }
 
 @media (max-width: 768px) {
@@ -120,6 +121,22 @@ nav {
 
     .container-fluid {
         width: calc((100vw - 24px) * 0.618) !important;
+    }
+
+    .container-fluid {
+        justify-content: center;
+    }
+
+    .navbar-toggler {
+        margin: 0 auto;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .nav-item {
+        width: 100%;
     }
 }
 
