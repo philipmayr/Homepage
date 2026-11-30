@@ -421,7 +421,11 @@ nav {
     -webkit-mask-image: none;
 } */
 
-/* .navbar-nav {
-    padding-top: 3px;
-    padding-bottom: 3px;
-} */
+    /* .navbar-nav {
+        padding-top: 3px;
+        padding-bottom: 3px;
+    } */
+
+.homepage .homepage-card {
+    max-width: calc(100vw * 0.618);
+}
