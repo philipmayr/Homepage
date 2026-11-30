@@ -441,3 +441,7 @@ nav {
     flex: 0 1 auto;
     height: auto;
 }
+
+.homepage-card .card-body {
+    padding-bottom: 1rem;
+}
