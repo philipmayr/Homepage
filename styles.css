@@ -330,6 +330,8 @@ nav {
 .navbar-collapse {
     overflow-x: auto;
     overflow-y: hidden;
+
+    scrollbar-width: thin;
 }
 
 .navbar-nav {
@@ -337,6 +339,30 @@ nav {
     white-space: nowrap;
     width: max-content;
     margin: 0 auto;
+}
+
+.navbar-collapse::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.navbar-collapse::-webkit-scrollbar {
+    display: none;
+}
+
+.navbar-collapse::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+.navbar-fade-wrapper::after {
+    opacity: 1;
+    transition: opacity 0.2s;
+}
+
+.navbar-collapse.at-end + .fade,
+.navbar-fade-wrapper.at-end::after {
+    opacity: 0;
 }
 
 .card {
@@ -356,4 +382,41 @@ nav {
 
 .nav-link {
     white-space: nowrap;
+}
+
+.navbar-collapse {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.navbar-collapse.at-start:not(.at-end) {
+    -webkit-mask-image: linear-gradient(
+        to right,
+        black 33.3%,
+        black 66.6%,
+        transparent 100%
+    );
+}
+
+.navbar-collapse:not(.at-start):not(.at-end) {
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent 0%,
+        black 33.3%,
+        black 66.6%,
+        transparent 100%
+    );
+}
+
+.navbar-collapse.at-end:not(.at-start) {
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent 0%,
+        black 33.3%,
+        black 66.6%
+    );
+}
+
+.navbar-collapse.at-start.at-end {
+    -webkit-mask-image: none;
 }
