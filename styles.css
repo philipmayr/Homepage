@@ -429,3 +429,10 @@ nav {
 .homepage .homepage-card {
     max-width: calc(100vw * 0.618);
 }
+
+@media (max-width: 768px) {
+    .homepage-card {
+        aspect-ratio: auto;
+        min-height: calc((100vw - 24px) / 1.618);
+    }
+}
