@@ -40,9 +40,9 @@ window.addEventListener("load", () => {
     const navbar = document.querySelector(".child-navbar");
 
     const rect = card.getBoundingClientRect();
-    const cardCenter = rect.top + rect.height / 2;
 
-    const offset = window.innerHeight / 2 - cardCenter;
+    const desiredTop = window.innerHeight / 3;
+    const offset = desiredTop - rect.top;
 
     card.style.transform = `translateY(${offset}px)`;
     navbar.style.transform = `translateY(${offset}px)`;
