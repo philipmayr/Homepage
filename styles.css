@@ -114,7 +114,7 @@ nav {
     margin-bottom: calc(100vh * 0.382 * 0.618);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 991.98px) {
     .homepage-card {
         width: calc(100vw - 24px);
     }
@@ -389,7 +389,7 @@ nav {
     overflow-y: hidden;
 }
 
-.navbar-collapse.at-start:not(.at-end) {
+/* .navbar-collapse.at-start:not(.at-end) {
     -webkit-mask-image: linear-gradient(
         to right,
         black 33.3%,
@@ -419,4 +419,9 @@ nav {
 
 .navbar-collapse.at-start.at-end {
     -webkit-mask-image: none;
-}
+} */
+
+/* .navbar-nav {
+    padding-top: 3px;
+    padding-bottom: 3px;
+} */

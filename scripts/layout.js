@@ -10,34 +10,57 @@ function updateNavbar() {
         fits ? "center" : "flex-start";
 }
 
-window.addEventListener("load", () => {
-    updateNavbar();
-
-    document
-        .querySelectorAll(".card")
-        .forEach(el => el.classList.add("ready"));
-});
-
-const nav = document.querySelector(".navbar-collapse");
-
 function updateFade() {
-    nav.classList.toggle("at-start", nav.scrollLeft <= 1);
+    const nav = document.querySelector(".navbar-collapse");
 
-    nav.classList.toggle(
-        "at-end",
-        nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 1
-    );
+    if (!nav) return;
+
+    const maxScroll = nav.scrollWidth - nav.clientWidth;
+
+    if (maxScroll <= 0) {
+        nav.style.webkitMaskImage = "none";
+        nav.style.maskImage = "none";
+        return;
+    }
+
+    const progress = nav.scrollLeft / maxScroll;
+
+    const maxFade = 11.1;
+    const minFade = maxFade / 6;
+
+    const leftFade =
+        progress <= 0.001
+            ? 0
+            : minFade +
+            (maxFade - minFade) * progress * progress;
+
+    const rightFade =
+        progress >= 0.999
+            ? 0
+            : minFade +
+            (maxFade - minFade) * (1 - progress) * (1 - progress);
+
+    const mask = `
+        linear-gradient(
+            to right,
+            transparent 0%,
+            black ${leftFade}%,
+            black ${100 - rightFade}%,
+            transparent 100%
+        )
+    `;
+
+    nav.style.webkitMaskImage = mask;
+    nav.style.maskImage = mask;
 }
 
-window.addEventListener("load", updateFade);
-window.addEventListener("resize", updateFade);
-nav.addEventListener("scroll", updateFade);
-
-window.addEventListener("load", () => {
+function positionHomepage() {
     if (!document.body.classList.contains("homepage")) return;
 
     const card = document.querySelector(".homepage-card");
     const navbar = document.querySelector(".child-navbar");
+
+    if (!card || !navbar) return;
 
     const rect = card.getBoundingClientRect();
 
@@ -46,4 +69,26 @@ window.addEventListener("load", () => {
 
     card.style.transform = `translateY(${offset}px)`;
     navbar.style.transform = `translateY(${offset}px)`;
+}
+
+window.addEventListener("load", () => {
+    updateNavbar();
+    updateFade();
+    positionHomepage();
+
+    document
+        .querySelectorAll(".card")
+        .forEach(el => el.classList.add("ready"));
+
+    const nav = document.querySelector(".navbar-collapse");
+
+    if (nav) {
+        nav.addEventListener("scroll", updateFade);
+    }
+});
+
+window.addEventListener("resize", () => {
+    updateNavbar();
+    updateFade();
+    positionHomepage();
 });
