@@ -110,7 +110,7 @@ nav {
 }
 
 .homepage-card {
-    width: calc(100vw * 0.382);
+    width: calc(100vw * 0.382 * 0.618);
     margin-bottom: calc(100vh * 0.382 * 0.618);
 }
 
