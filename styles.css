@@ -436,3 +436,8 @@ nav {
         height: auto;
     }
 }
+
+.homepage-card {
+    flex: 0 1 auto;
+    height: auto;
+}
