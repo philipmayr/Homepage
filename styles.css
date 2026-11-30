@@ -426,9 +426,13 @@ nav {
         padding-bottom: 3px;
     } */
 
-@media (max-width: 991.98px) {}
+@media (max-width: 991.98px) {
     .homepage .homepage-card {
+        width: calc(100vw - 24px);
         max-width: calc(100vw * 0.618);
+
+        aspect-ratio: auto !important;
+        min-height: calc((100vw - 24px) / 1.618);
         height: auto;
     }
 }
