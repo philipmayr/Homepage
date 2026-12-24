@@ -105,7 +105,7 @@
                             </h4>
 
                             <p class="text-muted">
-                                Makes twelve (12) pancakes.
+                                Makes <span class="scaled-yield" data-base-amount="12" data-unit="pancake">12 pancakes</span>.
                             </p>
 
                             <div class="accordion">
@@ -125,15 +125,40 @@
 
                                         <div class="accordion-body text-start">
 
+                                            <div class="recipe-scaler mb-3">
+                                                <div class="btn-group btn-group-sm" role="group"
+                                                    aria-label="Scale pancake ingredients">
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="0.5"
+                                                        aria-pressed="false">0.5×</button>
+                                                    <button class="btn btn-secondary" type="button" data-scale="1"
+                                                        aria-pressed="true">1×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="2"
+                                                        aria-pressed="false">2×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="3"
+                                                        aria-pressed="false">3×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="custom"
+                                                        aria-pressed="false">Other</button>
+                                                </div>
+                                                <div class="input-group input-group-sm mt-2 custom-scale-input" hidden>
+                                                    <label class="input-group-text" for="customScale1">Custom Multiplier</label>
+                                                    <div class="custom-scale-number">
+                                                        <input class="form-control custom-scale-value" id="customScale1" type="number"
+                                                            min="0.1" max="100" step="any" value="4" inputmode="decimal">
+                                                    </div>
+                                                </div>
+                                                <p class="scale-error text-danger small mt-1" role="alert" hidden></p>
+                                                <p class="scale-announcement visually-hidden" aria-live="polite"></p>
+                                            </div>
+
                                             <div class="row">
                                                 <div class="col-md-6">
                                                     <h5>Dry Ingredients</h5>
                                                     <ul>
-                                                        <li>2 cups whole wheat flour</li>
-                                                        <li>1½ teaspoons baking soda</li>
-                                                        <li>1 teaspoon tartaric acid (cream of tartar)</li>
-                                                        <li>½ teaspoon cornstarch</li>
-                                                        <li>½ teaspoon salt</li>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="cup">2 cups</span> whole wheat flour</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1.5" data-unit="teaspoon">1½ teaspoons</span> baking soda</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1" data-unit="teaspoon">1 teaspoon</span> tartaric acid (cream of tartar)</li>
+                                                        <li><span class="scaled-amount" data-base-amount="0.5" data-unit="teaspoon">½ teaspoon</span> cornstarch</li>
+                                                        <li><span class="scaled-amount" data-base-amount="0.5" data-unit="teaspoon">½ teaspoon</span> salt</li>
                                                         <li>A few dashes (3 or 4) of ground cardamom</li>
                                                     </ul>
                                                 </div>
@@ -141,10 +166,10 @@
                                                 <div class="col-md-6">
                                                     <h5>Wet Ingredients</h5>
                                                     <ul>
-                                                        <li>1½ cups buttermilk</li>
-                                                        <li>⅓ cup unsalted butter, melted</li>
-                                                        <li>2 teaspoons vanilla extract</li>
-                                                        <li>2 large eggs</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1.5" data-unit="cup">1½ cups</span> buttermilk</li>
+                                                        <li><span class="scaled-amount" data-base-amount="0.3333333333" data-unit="cup">⅓ cup</span> unsalted butter, melted</li>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="teaspoon">2 teaspoons</span> vanilla extract</li>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="large egg">2 large eggs</span></li>
                                                     </ul>
                                                 </div>
                                             </div>
@@ -230,6 +255,262 @@
                                 </div>
 
                             </div>
+                        </div>
+                    </div>
+
+                    <!-- ======================= -->
+                    <!-- EGG FLOWER SOUP RECIPE -->
+                    <!-- ======================= -->
+
+                    <div class="card recipe-card">
+                        <div class="card-body recipe-card-body">
+
+                            <h4 class="card-title">
+                                Egg Flower Soup
+                            </h4>
+
+                            <p class="text-muted">
+                                Makes <span class="scaled-yield" data-base-amount="4" data-unit="cup">4 cups</span> of soup.
+                            </p>
+
+                            <div class="accordion">
+
+                                <!-- Ingredients -->
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="ingredientsHeading2">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#ingredientsCollapse2"
+                                            aria-expanded="false" aria-controls="ingredientsCollapse2">
+                                            Ingredients
+                                        </button>
+                                    </h2>
+
+                                    <div id="ingredientsCollapse2" class="accordion-collapse collapse"
+                                        aria-labelledby="ingredientsHeading2">
+
+                                        <div class="accordion-body text-start">
+                                            <div class="recipe-scaler mb-3">
+                                                <div class="btn-group btn-group-sm" role="group"
+                                                    aria-label="Scale soup ingredients">
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="0.5"
+                                                        aria-pressed="false">0.5×</button>
+                                                    <button class="btn btn-secondary" type="button" data-scale="1"
+                                                        aria-pressed="true">1×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="2"
+                                                        aria-pressed="false">2×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="3"
+                                                        aria-pressed="false">3×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="custom"
+                                                        aria-pressed="false">Other</button>
+                                                </div>
+                                                <div class="input-group input-group-sm mt-2 custom-scale-input" hidden>
+                                                    <label class="input-group-text" for="customScale2">Custom Multiplier</label>
+                                                    <div class="custom-scale-number">
+                                                        <input class="form-control custom-scale-value" id="customScale2" type="number"
+                                                            min="0.1" max="100" step="any" value="4" inputmode="decimal">
+                                                    </div>
+                                                </div>
+                                                <p class="scale-error text-danger small mt-1" role="alert" hidden></p>
+                                                <p class="scale-announcement visually-hidden" aria-live="polite"></p>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-6">
+                                                    <h5>Dry Ingredients</h5>
+                                                    <ul>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="tablespoon">2 tablespoons</span> cornstarch</li>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="teaspoon">2 teaspoons</span> ground ginger</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1" data-unit="teaspoon">1 teaspoon</span> garlic powder</li>
+                                                        <li><span class="scaled-amount" data-base-amount="0.125" data-unit="teaspoon">⅛ teaspoon</span> white pepper</li>
+                                                        <li><span class="scaled-amount" data-base-amount="0.125" data-unit="teaspoon">⅛ teaspoon</span> turmeric</li>
+                                                        <li>Salt and freshly-cracked black pepper, to taste</li>
+                                                        <li>Chopped green onions, for garnish</li>
+                                                    </ul>
+                                                </div>
+
+                                                <div class="col-md-6">
+                                                    <h5>Wet Ingredients</h5>
+                                                    <ul>
+                                                        <li><span class="scaled-amount" data-base-amount="4" data-unit="cup">4 cups</span> chicken broth</li>
+                                                        <li><span class="scaled-amount" data-base-amount="3" data-unit="large egg">3 large eggs</span>, beaten</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1" data-unit="teaspoon">1 teaspoon</span> toasted sesame oil</li>
+                                                        <li>A splash of soy sauce (optional)</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Instructions -->
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="instructionsHeading2">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#instructionsCollapse2"
+                                            aria-expanded="false" aria-controls="instructionsCollapse2">
+                                            Instructions
+                                        </button>
+                                    </h2>
+
+                                    <div id="instructionsCollapse2" class="accordion-collapse collapse"
+                                        aria-labelledby="instructionsHeading2">
+
+                                        <div class="accordion-body text-start">
+                                            <ol>
+                                                <li>
+                                                    Whisk cornstarch into some cool water or broth until dissolved. Pour
+                                                    mixture into saucepan with leftover broth; whisk in ginger,
+                                                    garlic powder, and white pepper until smooth. Heat over high heat
+                                                    until broth simmers, stirring every so often.
+                                                </li>
+                                                <li>
+                                                    Meanwhile, whisk eggs together in small measuring cup or bowl.
+                                                </li>
+                                                <li>
+                                                    Once broth simmers, whirl round and round with whisk or two
+                                                    chopsticks. Skim foam from surface if needed.
+                                                    Slowly pour beaten eggs in thin stream into soup while stirring
+                                                    to make egg ribbons.
+                                                </li>
+                                                <li>
+                                                    Take off from heat and stir in sesame oil. Season with extra salt and
+                                                    white pepper to taste.
+                                                </li>
+                                                <li>
+                                                    Serve garnished with green onions and twist of black pepper.
+                                                    Stir in splash of soy sauce, if using.
+                                                </li>
+                                            </ol>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- ======================= -->
+                    <!-- HOT CHOCOLATE RECIPE -->
+                    <!-- ======================= -->
+
+                    <div class="card recipe-card">
+                        <div class="card-body recipe-card-body">
+
+                            <h4 class="card-title">
+                                Coconut Hot Chocolate
+                            </h4>
+
+                            <p class="text-muted">
+                                Makes <span class="scaled-yield" data-base-amount="4" data-unit="large mug">4 mugs</span>.
+                            </p>
+
+                            <div class="accordion">
+
+                                <!-- Ingredients -->
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="ingredientsHeading3">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#ingredientsCollapse3"
+                                            aria-expanded="false" aria-controls="ingredientsCollapse3">
+                                            Ingredients
+                                        </button>
+                                    </h2>
+
+                                    <div id="ingredientsCollapse3" class="accordion-collapse collapse"
+                                        aria-labelledby="ingredientsHeading3">
+
+                                        <div class="accordion-body text-start">
+                                            <div class="recipe-scaler mb-3">
+                                                <div class="btn-group btn-group-sm" role="group"
+                                                    aria-label="Scale hot chocolate ingredients">
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="0.5"
+                                                        aria-pressed="false">0.5×</button>
+                                                    <button class="btn btn-secondary" type="button" data-scale="1"
+                                                        aria-pressed="true">1×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="2"
+                                                        aria-pressed="false">2×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="3"
+                                                        aria-pressed="false">3×</button>
+                                                    <button class="btn btn-outline-secondary" type="button" data-scale="custom"
+                                                        aria-pressed="false">Other</button>
+                                                </div>
+                                                <div class="input-group input-group-sm mt-2 custom-scale-input" hidden>
+                                                    <label class="input-group-text" for="customScale3">Custom Multiplier</label>
+                                                    <div class="custom-scale-number">
+                                                        <input class="form-control custom-scale-value" id="customScale3" type="number"
+                                                            min="0.1" max="100" step="any" value="4" inputmode="decimal">
+                                                    </div>
+                                                </div>
+                                                <p class="scale-error text-danger small mt-1" role="alert" hidden></p>
+                                                <p class="scale-announcement visually-hidden" aria-live="polite"></p>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-6">
+                                                    <h5>Dry Ingredients</h5>
+                                                    <ul>
+                                                        <li><span class="scaled-amount" data-base-amount="0.5" data-unit="cup">½ cup</span> unsweetened cocoa powder</li>
+                                                        <li><span class="scaled-amount" data-base-amount="0.25" data-unit="cup">¼ cup</span> unrefined brown sugar, or to taste</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1" data-unit="teaspoon">1 teaspoon</span> of ground cardamom (optional)</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1" data-unit="teaspoon">1 teaspoon</span> of ground Ceylon (Sri Lankan) cinnamon (optional)</li>
+                                                    </ul>
+                                                </div>
+
+                                                <div class="col-md-6">
+                                                    <h5>Wet Ingredients</h5>
+                                                    <ul>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="cup">1 cup</span> pure water</li>
+                                                        <li><span class="scaled-amount" data-base-amount="4" data-unit="cup">4 cups</span> whole milk</li>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="cup">1 cup</span> whipping cream (or half and half)</li>
+                                                        <li><span class="scaled-amount" data-base-amount="2" data-unit="tablespoon">2 tablespoons</span> coconut oil</li>
+                                                        <li><span class="scaled-amount" data-base-amount="1" data-unit="tablespoon">1 tablespoon</span> vanilla extract</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Instructions -->
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="instructionsHeading3">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#instructionsCollapse3"
+                                            aria-expanded="false" aria-controls="instructionsCollapse3">
+                                            Instructions
+                                        </button>
+                                    </h2>
+
+                                    <div id="instructionsCollapse3" class="accordion-collapse collapse"
+                                        aria-labelledby="instructionsHeading3">
+
+                                        <div class="accordion-body text-start">
+                                            <ol>
+                                                <li>
+                                                    Add cocoa powder and sugar to saucepan.&nbsp;&nbsp;Pour boiling
+                                                    water over cocoa and turn heat to high.&nbsp;&nbsp;Whisk until
+                                                    completely smooth, with no lumps.
+                                                </li>
+                                                <li>
+                                                    Stir in coconut oil until fully melted.&nbsp;&nbsp;Stir in
+                                                    cardamom and cinnamon, if using.
+                                                </li>
+                                                <li>
+                                                    Stir in vanilla extract, then cream, then milk.
+                                                </li>
+                                                <li>
+                                                    Turn heat down to medium.&nbsp;&nbsp;Heat for several minutes
+                                                    until hot throughout, stirring every now and then.&nbsp;&nbsp;Do not
+                                                    boil.
+                                                </li>
+                                                <li>
+                                                    Pour into mugs and serve hot.
+                                                </li>
+                                            </ol>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
 
                         </div>
                     </div>
@@ -238,6 +519,8 @@
             </div>
         </div>
     </div>
+    <script src="scripts/recipe-scaler.js"></script>
+    <script src="scripts/recipe-card-toggle.js"></script>
     <script src="scripts/layout.js"></script>
 
 </body>

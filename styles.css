@@ -286,6 +286,10 @@ nav {
     margin-bottom: auto;
 }
 
+.recipe-card + .recipe-card {
+    margin-top: 1rem;
+}
+
 .recipe-card ul {
     list-style: none;
     padding-left: 1.618rem;
@@ -294,6 +298,80 @@ nav {
 .recipe-card ul li::before {
     content: "⟡ ";
     opacity: 0.667;
+}
+
+.recipe-scaler {
+    container: recipe-scaler / inline-size;
+    width: 100%;
+    min-width: 0;
+    margin-inline: auto;
+}
+
+.recipe-scaler .btn-group {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: 100%;
+}
+
+.recipe-scaler .btn-group>.btn {
+    width: 100%;
+    min-width: 0;
+    margin-left: 0;
+    padding-inline: 0.1rem;
+    font-size: clamp(0.5rem, 2.5vw, 0.875rem);
+    white-space: nowrap;
+}
+
+.recipe-scaler .btn-group>.btn:not(:first-child) {
+    border-left-width: 0;
+}
+
+.recipe-scaler .btn-secondary {
+    --bs-btn-bg: rgba(108, 117, 125, 0.618);
+    --bs-btn-border-color: rgba(108, 117, 125, 0.618);
+    --bs-btn-hover-bg: rgba(108, 117, 125, 0.618);
+    --bs-btn-hover-border-color: rgba(108, 117, 125, 0.618);
+    --bs-btn-active-bg: rgba(108, 117, 125, 0.618);
+    --bs-btn-active-border-color: rgba(108, 117, 125, 0.618);
+}
+
+.recipe-scaler .custom-scale-input {
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    grid-template-areas: "label number";
+    align-items: stretch;
+    width: 100%;
+}
+
+.recipe-scaler .custom-scale-input label {
+    grid-area: label;
+    color: #6c757d;
+    background-color: transparent;
+    border-color: #6c757d;
+    justify-content: center;
+    min-width: 0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.recipe-scaler .custom-scale-number {
+    grid-area: number;
+    min-width: 0;
+    width: 100%;
+}
+
+.recipe-scaler .custom-scale-value {
+    width: 100%;
+    min-width: 0;
+}
+
+@container recipe-scaler (max-width: 18rem) {
+    .recipe-scaler .custom-scale-input {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "label"
+            "number";
+    }
 }
 
 .recipe-card ol {
