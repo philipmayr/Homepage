@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+    <defs>
+        <linearGradient id="star-color" x1="6" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FFE17A"/>
+            <stop offset="0.48" stop-color="#F4D887"/>
+            <stop offset="1" stop-color="#C5D2E0"/>
+        </linearGradient>
+        <filter id="star-glow" x="-60%" y="-60%" width="220%" height="220%">
+            <feGaussianBlur stdDeviation="0.55" result="blur"/>
+            <feFlood flood-color="#FFD95C" flood-opacity="0.72" result="glow-color"/>
+            <feComposite in="glow-color" in2="blur" operator="in" result="soft-glow"/>
+            <feMerge>
+                <feMergeNode in="soft-glow"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+    <g fill="url(#star-color)" filter="url(#star-glow)">
+        <path transform="translate(16 8) scale(0.9)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
+        <path transform="translate(6 18) scale(0.556)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
+        <path transform="translate(20 18) scale(0.344)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
+    </g>
+</svg>
