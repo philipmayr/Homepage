@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
     <defs>
-        <linearGradient id="star-color" x1="6" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#FFE17A"/>
-            <stop offset="0.48" stop-color="#F4D887"/>
-            <stop offset="1" stop-color="#C5D2E0"/>
-        </linearGradient>
+        <radialGradient id="star-color" cx="12" cy="12" r="17" fx="12" fy="12" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#E8F0F6" stop-opacity="0.96"/>
+            <stop offset="0.42" stop-color="#9FB3C5" stop-opacity="0.92"/>
+            <stop offset="1" stop-color="#40566B" stop-opacity="0.88"/>
+        </radialGradient>
         <filter id="star-glow" x="-60%" y="-60%" width="220%" height="220%">
-            <feGaussianBlur stdDeviation="0.55" result="blur"/>
-            <feFlood flood-color="#FFD95C" flood-opacity="0.72" result="glow-color"/>
+            <feGaussianBlur stdDeviation="0.6" result="blur"/>
+            <feFlood flood-color="#AFC9DE" flood-opacity="0.72" result="glow-color"/>
             <feComposite in="glow-color" in2="blur" operator="in" result="soft-glow"/>
             <feMerge>
                 <feMergeNode in="soft-glow"/>
@@ -15,9 +15,9 @@
             </feMerge>
         </filter>
     </defs>
-    <g fill="url(#star-color)" filter="url(#star-glow)">
-        <path transform="translate(16 8) scale(0.9)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
-        <path transform="translate(6 18) scale(0.556)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
-        <path transform="translate(20 18) scale(0.344)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
+    <g fill="url(#star-color)" filter="url(#star-glow)" stroke="#E7F1F8" stroke-opacity="0.72" stroke-width="0.35">
+        <path transform="translate(12 5.74) scale(0.8)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
+        <path transform="translate(5.74 18.26) scale(0.8)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
+        <path transform="translate(18.26 18.26) scale(0.8)" d="M0 -7C1.1667 -3.5 3.5 -1.1667 7 0C3.5 1.1667 1.1667 3.5 0 7C-1.1667 3.5 -3.5 1.1667 -7 0C-3.5 -1.1667 -1.1667 -3.5 0 -7Z"/>
     </g>
 </svg>
